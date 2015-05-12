@@ -27,5 +27,5 @@ Multiple:
 
 With *:
 {
-"EC1A":"15"
+"EC1A *":"15"
 }
